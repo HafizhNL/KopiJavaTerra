@@ -17,6 +17,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 84px;
 }
 
 body {
@@ -489,6 +490,7 @@ a { color: inherit; text-decoration: none; }
 
 /* === STYLE RESPONSIVE / TAMPILAN PONSEL === */
 @media (max-width: 640px) {
+    html { scroll-padding-top: 72px; }
     .container { width: calc(100% - 40px); }
     .navbar { min-height: 72px; }
     .menu-toggle {
@@ -549,7 +551,6 @@ a { color: inherit; text-decoration: none; }
 
 /* === AKSESIBILITAS: MENGURANGI GERAK === */
 @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: .01ms !important; }
     .reveal-ready { opacity: 1; transform: none; transition: none; }
 }
