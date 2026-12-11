@@ -1,3 +1,5 @@
+
+
 class Product {
     constructor({ name, description, price, image, imageAlt, tag }) {
         this.name = name;
@@ -79,7 +81,7 @@ const products = [
         name: "Original",
         description: "Espresso lembut, susu segar, dan manis alami gula aren.",
         price: "Rp 28.000",
-        image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",
+        image: "photo/javaterra_original.jpeg",
         imageAlt: "Kopi susu dengan es",
         tag: "Favorit"
     }),
@@ -87,7 +89,7 @@ const products = [
         name: "Creamy",
         description: "Kopi hitam dengan karakter cokelat, rempah, dan akhir yang bersih.",
         price: "Rp 22.000",
-        image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85",
+        image: "photo/javaterra_creamy.jpeg",
         imageAlt: "Kopi hitam yang disajikan di cangkir",
         tag: "House blend"
     }),
@@ -95,18 +97,18 @@ const products = [
         name: "Cokelat",
         description: "Ekstraksi dingin selama 18 jam, ringan, segar, dan menyegarkan.",
         price: "Rp 26.000",
-        image: "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=85",
+        image: "photo/javaterra_chocolate.jpeg",
         imageAlt: "Minuman kopi dingin dengan es",
         tag: "Segar"
     }),
-    new Product({
-        name: "Sweet",
-        description: "Espresso dan susu lembut dengan sentuhan gula aren khas Jawa.",
-        price: "Rp 30.000",
-        image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85",
-        imageAlt: "Kopi latte hangat dengan latte art",
-        tag: "Creamy"
-    })
+    // new Product({
+    //     name: "Sweet",
+    //     description: "Espresso dan susu lembut dengan sentuhan gula aren khas Jawa.",
+    //     price: "Rp 30.000",
+    //     image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85",
+    //     imageAlt: "Kopi latte hangat dengan latte art",
+    //     tag: "Creamy"
+    // })
 ];
 
 const productGrid = document.querySelector(".product-grid");
